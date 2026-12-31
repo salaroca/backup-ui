@@ -1,10 +1,10 @@
 <?php
 
-namespace Sergi Sala\BackupUi\Tests;
+namespace Salaroca\BackupUi\Tests;
 
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Orchestra\Testbench\TestCase as Orchestra;
-use Sergi Sala\BackupUi\BackupUiServiceProvider;
+use Salaroca\BackupUi\BackupUiServiceProvider;
 
 class TestCase extends Orchestra
 {
@@ -13,7 +13,7 @@ class TestCase extends Orchestra
         parent::setUp();
 
         Factory::guessFactoryNamesUsing(
-            fn (string $modelName) => 'Sergi Sala\\BackupUi\\Database\\Factories\\'.class_basename($modelName).'Factory'
+            fn (string $modelName) => 'Salaroca\\BackupUi\\Database\\Factories\\'.class_basename($modelName).'Factory'
         );
     }
 

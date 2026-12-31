@@ -1,6 +1,6 @@
 <?php
 
-// config for Sergi Sala/BackupUi
+// config for Salaroca/BackupUi
 return [
 
 ];

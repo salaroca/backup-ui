@@ -52,7 +52,7 @@ php artisan vendor:publish --tag="backup-ui-views"
 ## Usage
 
 ```php
-$backupUi = new Sergi Sala\BackupUi();
+$backupUi = new Salaroca\BackupUi\BackupUi();
 echo $backupUi->echoPhrase('Hello, Sergi Sala!');
 ```
 

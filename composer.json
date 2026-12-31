@@ -34,13 +34,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Sergi Sala\\BackupUi\\": "src/",
-            "Sergi Sala\\BackupUi\\Database\\Factories\\": "database/factories/"
+            "Salaroca\\BackupUi\\": "src/",
+            "Salaroca\\BackupUi\\Database\\Factories\\": "database/factories/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Sergi Sala\\BackupUi\\Tests\\": "tests/",
+            "Salaroca\\BackupUi\\Tests\\": "tests/",
             "Workbench\\App\\": "workbench/app/"
         }
     },
@@ -62,10 +62,10 @@
     "extra": {
         "laravel": {
             "providers": [
-                "Sergi Sala\\BackupUi\\BackupUiServiceProvider"
+                "Salaroca\\BackupUi\\BackupUiServiceProvider"
             ],
             "aliases": {
-                "BackupUi": "Sergi Sala\\BackupUi\\Facades\\BackupUi"
+                "BackupUi": "Salaroca\\BackupUi\\Facades\\BackupUi"
             }
         }
     },

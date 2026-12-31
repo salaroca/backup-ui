@@ -1,6 +1,6 @@
 <?php
 
-namespace Sergi Sala\BackupUi\Database\Factories;
+namespace Salaroca\BackupUi\Database\Factories;
 
 use Illuminate\Database\Eloquent\Factories\Factory;
 

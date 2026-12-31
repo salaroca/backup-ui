@@ -1,6 +1,6 @@
 <?php
 
-namespace Sergi Sala\BackupUi\Commands;
+namespace Salaroca\BackupUi\Commands;
 
 use Illuminate\Console\Command;
 

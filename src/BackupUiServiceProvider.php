@@ -1,10 +1,10 @@
 <?php
 
-namespace Sergi Sala\BackupUi;
+namespace Salaroca\BackupUi;
 
+use Salaroca\BackupUi\Commands\BackupUiCommand;
 use Spatie\LaravelPackageTools\Package;
 use Spatie\LaravelPackageTools\PackageServiceProvider;
-use Sergi Sala\BackupUi\Commands\BackupUiCommand;
 
 class BackupUiServiceProvider extends PackageServiceProvider
 {
@@ -19,6 +19,7 @@ class BackupUiServiceProvider extends PackageServiceProvider
             ->name('backup-ui')
             ->hasConfigFile()
             ->hasViews()
+            ->hasRoute('web')
             ->hasMigration('create_backup_ui_table')
             ->hasCommand(BackupUiCommand::class);
     }

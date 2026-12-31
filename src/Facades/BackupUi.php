@@ -1,16 +1,16 @@
 <?php
 
-namespace Sergi Sala\BackupUi\Facades;
+namespace Salaroca\BackupUi\Facades;
 
 use Illuminate\Support\Facades\Facade;
 
 /**
- * @see \Sergi Sala\BackupUi\BackupUi
+ * @see \Salaroca\BackupUi\BackupUi
  */
 class BackupUi extends Facade
 {
     protected static function getFacadeAccessor(): string
     {
-        return \Sergi Sala\BackupUi\BackupUi::class;
+        return \Salaroca\BackupUi\BackupUi::class;
     }
 }

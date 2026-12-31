@@ -1,5 +1,5 @@
 <?php
 
-use Sergi Sala\BackupUi\Tests\TestCase;
+use Salaroca\BackupUi\Tests\TestCase;
 
 uses(TestCase::class)->in(__DIR__);

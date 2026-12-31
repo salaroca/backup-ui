@@ -1,5 +1,5 @@
 <?php
 
-namespace Sergi Sala\BackupUi;
+namespace Salaroca\BackupUi;
 
 class BackupUi {}
